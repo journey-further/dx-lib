@@ -29,7 +29,7 @@
     "@types/node": "^22.10.0",
     "@typescript-eslint/eslint-plugin": "^8.24.0",
     "@typescript-eslint/parser": "^8.24.0",
-    "@vitest/coverage-v8": "^4.1.8",
+    "@vitest/coverage-v8": "^4.1.12",
     "audit-ci": "^7.1.0",
     "autoprefixer": "^10.4.20",
     "css-loader": "^7.1.2",
@@ -61,7 +61,7 @@
     "typedoc-github-theme": "^0.4.0",
     "typescript": "^5.7.3",
     "typescript-eslint": "^8.24.0",
-    "vitest": "^4.1.8"
+    "vitest": "^4.1.12"
   },
   "packageManager": "npm@10.9.8",
   "engines": {
@@ -69,7 +69,6 @@
     "npm": ">=10",
     "yarn": "please-use-npm"
   },
-  "dependencies": {},
   "overrides": {
     "brace-expansion": "^5.0.8",
     "postcss-color-rgba-fallback": {
