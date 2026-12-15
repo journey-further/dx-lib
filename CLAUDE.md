@@ -41,6 +41,7 @@ Each utility lives in its own file. The filename must exactly match the exported
 2. Add `export * from "./<functionName>";` to `src/modules/index.ts`.
 3. Run `npm run index` to regenerate `src/index.ts`.
 4. Create `__tests__/modules/<functionName>.spec.ts`.
+5. AI agents writing tests in jf-conversion are consumers of this library. Add the function to "Key modules to know" with one line on when to use it, and mark anything deprecated or an anti-pattern there.
 
 ### Changing anything on `window.jfLib` — read this first
 
@@ -66,4 +67,4 @@ TypeScript is compiled with `tsc` (using `tsconfig.prod.json`) and path aliases 
 
 ### Releases
 
-Releases are automated via the `cycjimmy/semantic-release-action` GitHub Action (`.github/workflows/release.yml`) using the Angular conventional commit format. Commit messages drive version bumps — use conventional commit prefixes (`feat:`, `fix:`, etc.). Runs automatically on push to `main` or `staging`.
+Releases are automated via the `cycjimmy/semantic-release-action` GitHub Action (`.github/workflows/release.yml`) using the Angular conventional commit format. Commit messages drive version bumps — use conventional commit prefixes (`feat:`, `fix:`, etc.). Runs automatically on push to `main`.
